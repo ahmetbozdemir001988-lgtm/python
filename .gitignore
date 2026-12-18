@@ -1,0 +1,53 @@
+# --- GitHub Auto (opencode / VS Code) ---
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+env/
+.python-version
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / editor / OS
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Buyuk medya / arsiv / model dosyalari
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.webm
+*.zip
+*.7z
+*.rar
+*.iso
+*.exe
+*.msi
+*.dll
+*.bin
+*.psd
+*.pt
+*.pth
+*.onnx
+*.h5
+*.safetensors
+*.ckpt
