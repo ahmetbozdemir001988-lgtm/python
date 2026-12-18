@@ -1,3 +1,5 @@
+#nullable enable
+
 namespace FadeOrnek;
 
 partial class Form1
