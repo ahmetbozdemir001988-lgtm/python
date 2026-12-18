@@ -59,18 +59,33 @@ Miks üç katmandan oluşur: **müzik + deniz dalgası yatağı + vapur motoru +
 | 0–60 sn | Deniz dalgası yatağı | Mixkit SFX 1189 *"Sea waves ambience"* (8–68 sn) | −12,0 dB | 1,4 sn fade-in, 3,0 sn fade-out; kesintisiz zemin |
 | 1,0–11,0 sn | Vapur güvertesi: motor + su | Mixkit SFX 1183 *"Motorboat on the sea"* (6–16,6 sn) | −9,0 dB | açılış güverte sahnesi; 1,6 sn fade-in, 2,0 sn fade-out |
 | 29,9–51,2 sn | Yolcu vapuru / kruvaziyer: alçak motor uğultusu | Mixkit SFX 3077 *"Ship engine loop"* (döngü, 420 Hz alçak geçiren) | −17,5 dB | 1,8 sn fade-in, 2,3 sn fade-out |
-| 4,6 sn | Martı (sol yakın) | Commons *Gull 1.ogg*, 6,4 sn'den 2,9 sn | −11 dB | güverte |
-| 10,6 sn | Martı (sağ yakın) | Commons *Gull 2.ogg*, 0–4,3 sn | −11,5 dB | köprü |
-| 17,4 sn | Martı sürüsü (uzak) | Commons *XC707075 Herring Gull*, 1,5–9,0 sn | −3,5 dB | tekneler |
-| 23,9 sn | Martı (sağ) | *Gull 1.ogg*, 10,8 sn'den 2,2 sn | −14,5 dB | Kız Kulesi geçişi |
-| 25,4 sn | Tek martı çığlığı (sağ) | *Gull 2.ogg*, 0–2,0 sn | −11,5 dB | Kız Kulesi |
-| 27,3 sn | Martı (sol) | *Gull 1.ogg*, 0,1–3,3 sn | −13,5 dB | Kız Kulesi |
-| 32,0 sn | Martı sürüsü (sağ) | *XC707075 Herring Gull*, 29–35 sn | −1,5 dB | vapur |
-| 38,6 sn | Martı (sol yakın) | *Gull 2.ogg*, 0–3,6 sn | −13,5 dB | kıyı tekneleri |
-| 44,6 sn | Martı sürüsü (sol) | *XC707075 Herring Gull*, 1,5–9,0 sn | −5,5 dB | kruvaziyer |
-| 50,2 sn | Uzak martı sürüsü | Commons *Gulls above the street at dawn.ogg*, 31–40 sn | +8,5 dB | gün batımı |
+| 23,45 sn | Martı (sol-orta) | Commons *Gull 1.ogg*, 6,4 sn'den 2,9 sn | −12,0 dB | Kız Kulesi; martı x≈611→630 px |
+| 25,35 sn | Martı çığlığı (orta) | *Gull 2.ogg*, 0–2,0 sn | −12,0 dB | Kız Kulesi; martı x≈665→680 px |
+| 26,75 sn | Martı (orta-sağ) | *Gull 1.ogg*, 0,1–3,1 sn | −13,0 dB | Kız Kulesi; martı x≈709→741 px |
+| 28,55 sn | Martı (sağa yaklaşıyor) | *Gull 2.ogg*, 0–2,2 sn | −12,5 dB | Kız Kulesi; martı x≈760→775 px |
+| 29,35 sn | Martı (sağ) | *Gull 1.ogg*, 6,4 sn'den 1,3 sn | −14,0 dB | Kız Kulesi; martı x≈782→810 px |
+| 53,60 sn (4,9 sn) | Uzak martı sürüsü | Commons *Gulls above the street at dawn.ogg*, 31–35,9 sn | +9,0 dB | gün batımı; ilk martı 53,76'da görünüyor |
+| 54,95 sn | Yakın martı çığlığı (orta) | *Gull 2.ogg*, 0–2,0 sn | −12,5 dB | gün batımı; ilk martı x≈832→922 px |
+| 56,20 sn | Martı (sağ) | *Gull 1.ogg*, 6,4 sn'den 1,4 sn | −13,5 dB | gün batımı; ilk martı x≈1061→1235 px |
+| 58,35 sn | İkinci martı (orta-sağ) | *Gull 2.ogg*, 0,3–2,3 sn | −13,0 dB | gün batımı; ikinci martı 58,08'de görünüyor |
 
 Her martı olayı stereo panoramaya yerleştirilir (sol/sağ katsayıları), 60 ms giriş / 300 ms çıkış fade'i vardır.
+
+**Martı sesleri yalnızca martının gerçekten göründüğü anlarda (COCO 'bird' taraması).** Kullanılan 9 klip `fasterrcnn_mobilenet_v3_large_fpn` (COCO, `bird` sınıfı) ile 0,5 sn aralıkla, kuş çıkan sahneler 0,25 sn aralıkla tarandı. Kontrol klibi 11129 ("Tower and birds time lapse") 170 kuş tespitiyle yöntemin çalıştığını doğruladı. Sonuç:
+
+| Klip (çıktı zamanı) | Kuş tespiti | Martı sesi |
+|---|---|---|
+| 11307 güverte (0,0–5,2) | 0 | yok |
+| 44906 tekneler (4,5–10,5) | 0 | yok |
+| 39193 Boğaz köprüsü (9,8–17,2) | 0 | yok |
+| 29009 tekneler (16,5–23,7) | 0 | yok |
+| 15709 Kız Kulesi (23,0–30,5) | **30 örnekte 1 martı, 23,16–30,41 sn; x: 611→810 px, y: 705→647 px** | 23,45–30,6 sn, 5 çağrı soldan sağa panlı |
+| 35390 yolcu vapuru (29,8–37,7) | 0 | yok |
+| 15639 kıyı tekneleri (37,0–44,2) | yalnızca skor 0,15–0,26 (belirsiz, 5 örnek) | yok |
+| 39192 kruvaziyer (43,5–51,1) | 0 | yok |
+| 15575 gün batımı (50,4–60,0) | **53,76–56,64 sn (1. martı, x: 698→1235 px, y: 40→168 px) ve 58,08–59,52 sn (2. martı, x: 772→1226 px)** | 53,60–59,3 sn, uzak sürü + 3 yakın çağrı |
+
+Önceki sürümde güverte, köprü, tekneler, vapur, kıyı tekneleri ve kruvaziyer sahnelerinde de martı sesi vardı; bu sahnelerde kuş görünmediği için kaldırıldı. Gün batımındaki sürü sesi de 50,2 sn yerine ilk martının göründüğü 53,6 sn'de başlatıldı.
 
 **Ses kaynakları ve lisanslar**
 - Mixkit SFX (Mixkit Sound Effects Free License): 1189 *Sea waves ambience*, 1183 *Motorboat on the sea*, 3077 *Ship engine loop*.
