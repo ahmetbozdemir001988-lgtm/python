@@ -125,17 +125,21 @@ fc.append(
 amb_labels.append('a_eng2')
 
 # 4) martı sesleri: (başlangıç sn, dosya, kaynak başlangıç sn, süre sn, kazanç dB, sol, sağ)
+# Yalnızca martıların GERÇEKTEN GÖRÜNDÜĞÜ anlar (COCO 'bird' tespitiyle doğrulandı):
+#   - Kız Kulesi (15709): tek martı 23,2-30,4 sn'de ekranın alt-ortasından sağa süzülüyor
+#     (kutu merkezi x: 611 -> 810 px), sesler de soldan sağa panlanıyor.
+#   - Gün batımı (15575): martılar 53,8-56,6 sn ve 58,1-59,5 sn'de gökyüzünde (x: 698 -> 1235).
+# Diğer sahnelerde (güverte, köprü, tekneler, vapur, kruvaziyer) kuş yok -> martı sesi yok.
 GULLS = [
-    (4.60,  'gull1.ogg',            6.4,  2.9, -11.0, 0.85, 0.45),   # güverte: sol yakın
-    (10.60, 'gull2.ogg',            0.0,  4.3, -11.5, 0.40, 0.90),   # köprü sahnesi: sağ yakın
-    (17.40, 'herringgull_cc0.mp3',  1.5,  7.5, -3.5,  0.65, 0.65),   # tekneler: uzaktan sürü
-    (23.90, 'gull1.ogg',            10.8, 2.2, -14.5, 0.45, 0.85),   # Kız Kulesi geçişi
-    (25.40, 'gull2.ogg',            0.0,  2.0, -11.5, 0.55, 0.80),   # Kız Kulesi: tek çığlık
-    (27.30, 'gull1.ogg',            0.1,  3.2, -13.5, 0.80, 0.50),   # Kız Kulesi: sol
-    (32.00, 'herringgull_cc0.mp3',  29.0, 6.0, -1.5,  0.45, 0.80),   # vapur: sağdan sürü
-    (38.60, 'gull2.ogg',            0.0,  3.6, -13.5, 0.85, 0.50),   # kıyı tekneleri: sol yakın
-    (44.60, 'herringgull_cc0.mp3',  1.5,  7.5, -5.5,  0.65, 0.45),   # kruvaziyer: uzaktan sürü
-    (50.20, 'gulls_dawn.ogg',       31.0, 9.0, 8.5,   0.60, 0.75),   # gün batımı: uzak martı sürüsü
+    (23.45, 'gull1.ogg',        6.4,  2.9, -12.0, 0.82, 0.50),   # Kız Kulesi: martı sol-orta
+    (25.35, 'gull2.ogg',        0.0,  2.0, -12.0, 0.65, 0.65),   # Kız Kulesi: martı ortada
+    (26.75, 'gull1.ogg',        0.1,  3.0, -13.0, 0.60, 0.65),   # Kız Kulesi: martı orta-sağ
+    (28.55, 'gull2.ogg',        0.0,  2.2, -12.5, 0.50, 0.75),   # Kız Kulesi: martı sağa yaklaşıyor
+    (29.35, 'gull1.ogg',        6.4,  1.3, -14.0, 0.42, 0.82),   # Kız Kulesi: martı sağda
+    (53.60, 'gulls_dawn.ogg',  31.0,  4.9,  8.0,  0.60, 0.75),   # gün batımı: ilk martı görününce uzaktan sürü
+    (54.95, 'gull2.ogg',        0.0,  2.0, -14.0, 0.50, 0.70),   # gün batımı: yakın çığlık (ilk martı sağa geçerken)
+    (56.20, 'gull1.ogg',        6.4,  1.4, -15.0, 0.42, 0.85),   # gün batımı: ilk martı sağ kenarda
+    (58.35, 'gull2.ogg',        0.3,  2.0, -14.5, 0.55, 0.70),   # gün batımı: ikinci martı görününce
 ]
 for n, (t_in, fn, s0, dur, gain, gl, gr) in enumerate(GULLS):
     idx = add_input(os.path.join(SFX, fn))
