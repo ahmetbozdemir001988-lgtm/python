@@ -42,7 +42,7 @@ Sonuç: Seçilen 9 klibin kullanılan bölümlerinde yüz tespiti yok; düşük 
 - Kare farkı analizi: maksimum 10,4 — sert kesme yok; sahne geçişleri yumuşak.
 - 25 fps kaynaklı kliplerde 30 fps'e dönüşüm nedeniyle tekrar eden kareler normaldir (25→30 dönüşümü); donma/bozuk kare yoktur.
 - Katmanlar: başlık 0,9–1,7 fade-in, 3,9–4,7 fade-out; etiket 24,4–25,0 fade-in, 28,4–29,0 fade-out (kare bazında parlaklık ölçümüyle doğrulandı).
-- Ses (müzik + ortam): −15,1 LUFS integrated, LRA 6,0 LU, true peak −1,1 dBFS (web için uygun seviye).
+- Ses (müzik + ortam): −15,0 LUFS integrated, LRA 6,0 LU, true peak −1,0 dBFS (web için uygun seviye).
 - `storyboard.jpg`: 9 sahneden 3×3 önizleme (2,5 / 7 / 13 / 20 / 26,5 / 34 / 40,5 / 47 / 54,5 sn).
 
 ## Ses
@@ -92,7 +92,7 @@ Her martı olayı stereo panoramaya yerleştirilir (sol/sağ katsayıları), 60 
 - Wikimedia Commons: *Gull 1.ogg* (avphillips, **kamu malı**), *Gull 2.ogg* (avphillips, **kamu malı**), *Gulls above the street at dawn.ogg* (earthcalling, **kamu malı**), *XC707075 – European Herring Gull – Larus argentatus.mp3* (Sonothèque ADVL, **CC0**).
 - Atıf gerektiren (CC BY-SA) hiçbir ses kullanılmadı.
 
-**Seviye dengesi** (`--stem` ile ölçüldü): 2–57 sn ortalamasında müzik −18,9 dB, ortam katmanı −21,2 dB; ortam müziğin **2,4 dB altında** (önceki sürümde 8,4 dB altındaydı). Martı/vapur olaylarında ortam öne geçer: 6. sn'de eşit (−18,4 / −18,5 dB), 34. sn'de +2,1 dB, 49–51. sn'de −1,5…−2 dB. Miks: **−15,1 LUFS** integrated, LRA 6,0 LU, true peak **−1,1 dBFS** (limiter −1 dBFS).
+**Seviye dengesi** (`--stem` ile ölçüldü): 2–57 sn ortalamasında müzik −18,5 dB, ortam katmanı −21,2 dB; ortam müziğin **2,7 dB altında**. Martı görünen anlarda ortam öne geçer: Kız Kulesi'nde 25. sn +1,4 dB, 27–28. sn ≈ eşit, 29. sn +2,2 dB; gün batımında 55. sn −3,4 dB, 56–57. sn −2,3 dB, 58. sn +1,9 dB, 59. sn +7,0 dB (martılar müziğin önünde). Miks: **−15,0 LUFS** integrated, LRA 6,0 LU, true peak **−1,0 dBFS** (limiter −1 dBFS).
 
 Kliplerin kendisinde ses yok (Mixkit 720p dosyaları sessizdir); tüm işitsel doku yukarıdaki katmanlardan gelir.
 
