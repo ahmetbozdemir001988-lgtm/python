@@ -47,7 +47,7 @@ Sonuç: Seçilen 9 klibin kullanılan bölümlerinde yüz tespiti yok; düşük 
 
 ## Ses
 
-Miks üç katmandan oluşur: **müzik + deniz dalgası yatağı + vapur motoru + martı sesleri**. Tüm katmanlar `amix` (normalize=0) ile kazançları korunarak birleştirilir; master kazancı +5,0 dB, limiter −1 dBFS. **Ortam önde, müzik yatak seviyesinde:** müzik −4,5 dB, dalga −12 dB, vapur motorları −9 / −17,5 dB, martılar −14,5…+8,5 dB.
+Miks üç katmandan oluşur: **müzik + deniz dalgası yatağı + vapur motoru + martı sesleri**. Tüm katmanlar `amix` (normalize=0) ile kazançları korunarak birleştirilir; master kazancı +5,4 dB, limiter −1 dBFS. **Ortam önde, müzik yatak seviyesinde:** müzik −4,5 dB, dalga −12 dB, vapur motorları −9 / −17,5 dB, martılar −14…+9 dB (yalnızca Kız Kulesi ve gün batımı sahnelerinde).
 
 ### Müzik
 - Mixkit **"Valley Sunset"** — Alejandro Magaña (A. M.), `music/127.mp3` (Mixkit Stock Music Free License). 0,6–60,6 sn aralığı, 1,2 sn fade-in, 3,5 sn fade-out, **−4,5 dB** (ortamı öne çıkarmak için kısıldı; önceki sürümde 0 dB idi).
