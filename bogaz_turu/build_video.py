@@ -86,7 +86,7 @@ add_input.next = len(CLIPS) + 2  # 9 klip + başlık + etiket = 11; sıradaki gi
 
 
 MUSIC_DB = -4.5     # müzik seviyesi (ortamı öne çıkarmak için kısıldı)
-MASTER_DB = 5.0     # son master kazancı (LUFS ayarı; stem ölçümüne göre kalibre edildi, hedef ~-15 LUFS)
+MASTER_DB = 5.4     # son master kazancı (LUFS ayarı; stem ölçümüne göre kalibre edildi, hedef ~-15 LUFS)
 WAVES_DB = -12.0    # deniz dalgası yatağı (ortam müziğin ~2,5 dB altında, martı olaylarında öne geçer)
 ENGINE1_DB = -9.0   # açılıştaki vapur güvertesi (motor + su)
 ENGINE2_DB = -17.5  # yolcu vapuru / kruvaziyer altındaki alçak motor uğultusu
