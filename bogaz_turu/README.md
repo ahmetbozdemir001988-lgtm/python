@@ -115,3 +115,5 @@ Katman seviyeleri `build_video.py` başındaki `MUSIC_DB`, `MASTER_DB`, `WAVES_D
 
 Kaynak klipler, ses efektleri, müzik, indirme/tarama betikleri ve ara çıktılar geçici klasörde: `%TEMP%\opencode\bosphorus\`
 (`assets\` klipler, `sfx\` ortam sesleri, `music\` müzik, `stem_music.wav` / `stem_amb.wav` / `mix_test.wav` ses ölçüm dosyaları, `ambient_check.py`, `stem_stats.py` ölçüm betikleri).
+
+Kuş (martı) tespiti: `bird_coco.py` (tüm klipler, 0,5 sn aralık, `fasterrcnn_mobilenet_v3_large_fpn` COCO modeli, `TORCH_HOME=%TEMP%\opencode\bosphorus\torch_cache`) ve `bird_fine.py` (kuş çıkan sahneler, 0,25 sn aralık). Sonuçlar: `bird_coco.json`, `bird_fine.json`. Torch/torchvision `%TEMP%\opencode\bosphorus\pylibs_tv` içine kuruludur; kontrol klibi `assets\11129-720.mp4`.
