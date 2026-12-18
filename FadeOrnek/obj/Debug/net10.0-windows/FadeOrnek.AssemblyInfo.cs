@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FadeOrnek")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8bb5153e36c87954850dc3ea2a489fb8431bfc2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3598b9a47a01160958686063ec64c53887712332")]
 [assembly: System.Reflection.AssemblyProductAttribute("FadeOrnek")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FadeOrnek")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
