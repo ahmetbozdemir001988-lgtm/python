@@ -136,10 +136,10 @@ GULLS = [
     (26.75, 'gull1.ogg',        0.1,  3.0, -13.0, 0.60, 0.65),   # Kız Kulesi: martı orta-sağ
     (28.55, 'gull2.ogg',        0.0,  2.2, -12.5, 0.50, 0.75),   # Kız Kulesi: martı sağa yaklaşıyor
     (29.35, 'gull1.ogg',        6.4,  1.3, -14.0, 0.42, 0.82),   # Kız Kulesi: martı sağda
-    (53.60, 'gulls_dawn.ogg',  31.0,  4.9,  8.0,  0.60, 0.75),   # gün batımı: ilk martı görününce uzaktan sürü
-    (54.95, 'gull2.ogg',        0.0,  2.0, -14.0, 0.50, 0.70),   # gün batımı: yakın çığlık (ilk martı sağa geçerken)
-    (56.20, 'gull1.ogg',        6.4,  1.4, -15.0, 0.42, 0.85),   # gün batımı: ilk martı sağ kenarda
-    (58.35, 'gull2.ogg',        0.3,  2.0, -14.5, 0.55, 0.70),   # gün batımı: ikinci martı görününce
+    (53.60, 'gulls_dawn.ogg',  31.0,  4.9,  9.0,  0.60, 0.75),   # gün batımı: ilk martı görününce uzaktan sürü
+    (54.95, 'gull2.ogg',        0.0,  2.0, -12.5, 0.50, 0.70),   # gün batımı: yakın çığlık (ilk martı sağa geçerken)
+    (56.20, 'gull1.ogg',        6.4,  1.4, -13.5, 0.42, 0.85),   # gün batımı: ilk martı sağ kenarda
+    (58.35, 'gull2.ogg',        0.3,  2.0, -13.0, 0.55, 0.70),   # gün batımı: ikinci martı görününce
 ]
 for n, (t_in, fn, s0, dur, gain, gl, gr) in enumerate(GULLS):
     idx = add_input(os.path.join(SFX, fn))
