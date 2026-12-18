@@ -89,8 +89,8 @@ Her martı olayı stereo panoramaya yerleştirilir (sol/sağ katsayıları), 60 
 
 **Ses kaynakları ve lisanslar**
 - Mixkit SFX (Mixkit Sound Effects Free License): 1189 *Sea waves ambience*, 1183 *Motorboat on the sea*, 3077 *Ship engine loop*.
-- Wikimedia Commons: *Gull 1.ogg* (avphillips, **kamu malı**), *Gull 2.ogg* (avphillips, **kamu malı**), *Gulls above the street at dawn.ogg* (earthcalling, **kamu malı**), *XC707075 – European Herring Gull – Larus argentatus.mp3* (Sonothèque ADVL, **CC0**).
-- Atıf gerektiren (CC BY-SA) hiçbir ses kullanılmadı.
+- Wikimedia Commons: *Gull 1.ogg* (avphillips, **kamu malı**), *Gull 2.ogg* (avphillips, **kamu malı**), *Gulls above the street at dawn.ogg* (earthcalling, **kamu malı**).
+- Atıf gerektiren (CC BY-SA) hiçbir ses kullanılmadı. (`sfx\` klasöründeki *XC707075 Herring Gull* CC0 kaydı önceki sürümde kullanılıyordu; son sürümde yer almıyor.)
 
 **Seviye dengesi** (`--stem` ile ölçüldü): 2–57 sn ortalamasında müzik −18,5 dB, ortam katmanı −21,2 dB; ortam müziğin **2,7 dB altında**. Martı görünen anlarda ortam öne geçer: Kız Kulesi'nde 25. sn +1,4 dB, 27–28. sn ≈ eşit, 29. sn +2,2 dB; gün batımında 55. sn −3,4 dB, 56–57. sn −2,3 dB, 58. sn +1,9 dB, 59. sn +7,0 dB (martılar müziğin önünde). Miks: **−15,0 LUFS** integrated, LRA 6,0 LU, true peak **−1,0 dBFS** (limiter −1 dBFS).
 
